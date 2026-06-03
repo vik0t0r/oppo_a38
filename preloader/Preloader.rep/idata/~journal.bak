@@ -1,0 +1,3 @@
+IADD:00000000:/preloader_k69v1_64_k419.bin
+IDSET:/preloader_k69v1_64_k419.bin:7f002aa912460045468420
+IMV:/preloader_k69v1_64_k419.bin:/preloader_k69v1_64_k419_2023.bin
